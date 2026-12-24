@@ -1,2 +1,0 @@
-FROM nginx
-USER 1000:1000
