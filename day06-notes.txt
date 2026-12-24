@@ -1,0 +1,9 @@
+GitHub Day 06 Practice
+
+Today I learned:
+- What are files in GitHub?
+- How to upload files
+- How to create new files
+- How to commit changes
+
+My Goal: AWS Cloud Engineer
